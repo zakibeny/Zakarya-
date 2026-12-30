@@ -16,17 +16,17 @@
       "manifest": {
         "id": "com.zakarya.voicetv",
         "title": "Voice TV",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "type": "web",
         "appDescription": "Experimental lightweight Arabic voice client for LG webOS; requires a separately configured secure AI relay.",
         "iconUri": "https://raw.githubusercontent.com/zakibeny/Zakarya-/main/icon.png",
         "sourceUrl": "https://github.com/zakibeny/Zakarya-",
         "rootRequired": false,
-        "ipkUrl": "https://raw.githubusercontent.com/zakibeny/Zakarya-/main/com.zakarya.voicetv_0.1.1_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/zakibeny/Zakarya-/main/com.zakarya.voicetv_0.1.2_all.ipk",
         "ipkHash": {
-          "sha256": "749c63a20d423bc683aa8265b3d9d92066fddb6a40fc17c5b1ff963aa5319244"
+          "sha256": "52fcb1f9928f2698167820c7f60bafcbf4407e9574771275e01e37653ff7dac6"
         },
-        "ipkSize": 7682
+        "ipkSize": 18094
       },
       "pool": "main",
       "shortDescription": "Experimental Arabic GPT voice client for webOS"
